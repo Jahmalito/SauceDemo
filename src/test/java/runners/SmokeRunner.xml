@@ -1,0 +1,18 @@
+<suite name="Smoke Test Suite" parallel="classes" thread-count="4">
+    <listeners>
+        <listener class-name="utils.TestNGReporter"/>
+    </listeners>
+    <test name="Smoke Tests">
+        <groups>
+            <run>
+                <include name="Smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="tests.ProductPageTests"/>
+            <class name="tests.LoginPageTests"/>
+            <class name="tests.CheckOutPageTests" />
+            <class name="tests.CartPageTests" />
+        </classes>
+    </test>
+</suite>
